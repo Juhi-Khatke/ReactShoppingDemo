@@ -10,7 +10,7 @@ type Fixtures = {
 export const test = base.extend<Fixtures>({
   productActions: async ({ page }, use) => {
     const productPage = new Product(page);
-    const actions = new ProductActions(productPage);
+    const actions = new ProductActions(productPage);  
     await use(actions);
   },
 });

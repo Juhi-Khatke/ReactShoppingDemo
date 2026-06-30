@@ -13,7 +13,7 @@ test.describe('React Shopping Cart E2E', () => {
     await productActions.verifyProductsVisible();
   });
 
-  test('TC3 - Add product to cart', async ({ productActions }) => {
+  test('TC3 - Add product to cart', async ({ productActions }) =>{
     await productActions.open(data.baseURL);
     await productActions.addFirstProductToCart();
     await productActions.verifyCartCount(1);
